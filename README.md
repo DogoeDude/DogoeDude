@@ -39,7 +39,7 @@
 <tr><td>
 
 ```
- Name       Reggie "Reji" Hermosisima
+ Name       Reggie Hermosisima
  Location   Philippines
  Education  BS Computer Science · USTP CDO '26
  Focus      Full Stack · API Integrations · Algorithm Design
