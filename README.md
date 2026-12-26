@@ -8,7 +8,7 @@
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=30&duration=3000&pause=2000&color=E0E0E0&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Hey+there%2C+I'm+Reji." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=30&duration=3000&pause=2000&color=E0E0E0&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Hey+there%2C" alt="Typing SVG" />
 
   <br/>
 
